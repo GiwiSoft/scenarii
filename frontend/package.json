@@ -13,7 +13,7 @@
     "@angular/compiler": "22.3.0",
     "@angular/core": "22.3.0",
     "@angular/forms": "22.3.0",
-    "@angular/platform-browser": "22.3.0",
+    "@angular/platform-browser": "22.3.2",
     "@angular/router": "22.3.0",
     "@popperjs/core": "^2.11.8",
     "bootstrap": "^5.3.8",
